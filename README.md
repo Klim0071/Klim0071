@@ -57,8 +57,7 @@ I build responsive web applications and keep the systems behind them running. My
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Klim0071&show_icons=true&theme=radical)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Klim0071&layout=compact&theme=radical)
+
 ![GitHub streak](https://streak-stats.demolab.com?user=Klim0071&theme=radical)
 
 ![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Klim0071&theme=radical)
